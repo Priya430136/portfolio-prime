@@ -134,7 +134,7 @@ export function Hero() {
           {[Github, Linkedin].map((Icon, i) => (
             <a
               key={i}
-              href="#"
+              href={i === 0 ? "https://github.com/Priya430136" : "https://linkedin.com/in/priya-sehrawat-310a18289"}
               className="size-11 grid place-items-center rounded-full glass hover:scale-110 hover:shadow-glow transition-all text-muted-foreground hover:text-foreground"
             >
               <Icon size={18} />

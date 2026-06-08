@@ -38,8 +38,8 @@ export function About() {
                 className="rounded-2xl w-full aspect-[3/4] object-cover"
               />
             </div>
-            <div className="absolute -bottom-4 -right-4 glass-strong rounded-2xl px-4 py-2 font-mono text-xs shadow-glow">
-              <span className="text-emerald-400">●</span> currently shipping
+            <div className="absolute -bottom-4 -right-4 glass-strong rounded-2xl px-4 py-2 font-mono text-xs shadow-glow max-w-[200px]">
+              Designed digital content and promotional materials for club events while contributing to the creative and branding initiatives of the multimedia club.
             </div>
           </div>
         </motion.div>
