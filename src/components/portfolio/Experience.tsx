@@ -85,6 +85,15 @@ export function Experience() {
                     <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
                       {it.description}
                     </p>
+                    <a
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`mt-4 inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-medium text-muted-foreground transition hover:bg-white/10 hover:text-foreground ${left ? "md:ml-auto" : ""}`}
+                    >
+                      <ExternalLink size={12} />
+                      View details
+                    </a>
                   </div>
                 </div>
               </motion.div>
