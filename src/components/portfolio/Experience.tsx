@@ -5,42 +5,42 @@ import { Briefcase, GraduationCap, Award, Users } from "lucide-react";
 const items = [
   {
     icon: Briefcase,
-    period: "2025 · Summer",
-    title: "Software Engineering Intern",
-    org: "Vertex Labs",
+    period: "2026 · Summer",
+    title: "Infrastructure Intern",
+    org: "Maruti Suzuki India Limited",
     description:
-      "Built a real-time analytics module used by 50k+ users. Migrated legacy services to TypeScript, cutting bug reports 38%.",
-  },
-  {
-    icon: Users,
-    period: "2024 · Present",
-    title: "Lead, Developer Student Club",
-    org: "VIT Bhopal University",
-    description:
-      "Organize hackathons, workshops, and technical talks for 400+ student developers across campus.",
+      "Studied data center infrastructure management concepts and built an infrastructure control prototype supporting visibility, monitoring, and asset tracking.",
   },
   {
     icon: Briefcase,
-    period: "2024 · Winter",
-    title: "Full-Stack Intern",
-    org: "Nimbus Cloud",
+    period: "2024-2025",
+    title: "Web Development Intern",
+    org: "Maruti Suzuki India Limited",
     description:
-      "Owned end-to-end delivery of an internal billing dashboard with Next.js, PostgreSQL, and Stripe.",
+      "Developed an internal web application using ASP.NET Web Forms and Oracle PL/SQL, automating data management and improving workflow efficiency.",
   },
   {
-    icon: Award,
-    period: "2023",
-    title: "Open Source Contributor",
-    org: "GSoC · Hacktoberfest",
+    icon: Users,
+    period: "2024-2025",
+    title: "Core Member, Matrix -The Multimedia Club",
+    org: "VIT Bhopal University",
     description:
-      "Shipped 30+ pull requests across React and Node.js ecosystems; merged 14 in production-grade libraries.",
+      "Designed digital content and promotional materials for club events while contributing to the creative and branding initiatives of the multimedia club.",
+  },
+  {
+    icon: Users,
+    period: "2024-2025",
+    title: "Core Member, UX Club",
+    org: "VIT Bhopal University",
+    description:
+      "Collaborated with the event management team to organize club activities, support student engagement initiatives, and contribute to the growth of the UX community on campus.",
   },
   {
     icon: GraduationCap,
     period: "2023 – 2027",
     title: "B.Tech, Computer Science",
     org: "VIT Bhopal University",
-    description: "Coursework: Algorithms, Distributed Systems, Machine Learning, HCI.",
+    description: "Coursework: Data Structures & Algorithms, Database Management Systems, Operating Systems, Computer Networks, Software Engineering.",
   },
 ];
 

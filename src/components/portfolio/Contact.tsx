@@ -4,10 +4,10 @@ import { Section, SectionHeader } from "./Section";
 import { Mail, MapPin, Github, Linkedin, Twitter, Send } from "lucide-react";
 
 const contactInfo = [
-  { icon: Mail, label: "Email", value: "hello@alexcarter.dev" },
-  { icon: MapPin, label: "Location", value: "Bengaluru, India" },
-  { icon: Linkedin, label: "LinkedIn", value: "in/alexcarter" },
-  { icon: Github, label: "GitHub", value: "@alexcarter" },
+  { icon: Mail, label: "Email", value: "sehrawatpriya430@gmail.com" },
+  { icon: MapPin, label: "Location", value: "Jhajjar, Haryana, India" },
+  { icon: Linkedin, label: "LinkedIn", value: "in/priya-sehrawat-310a18289" },
+  { icon: Github, label: "GitHub", value: "@Priya430136" },
 ];
 
 export function Contact() {
@@ -48,7 +48,7 @@ export function Contact() {
             {[Github, Linkedin, Twitter, Mail].map((Icon, i) => (
               <a
                 key={i}
-                href="#"
+                href={i === 0 ? "https://github.com/Priya430136" : i === 1 ? "https://linkedin.com/in/priya-sehrawat-310a18289" : "#"}
                 className="size-10 grid place-items-center rounded-full glass-strong hover:bg-white/10 hover:scale-110 transition-all text-muted-foreground hover:text-foreground"
               >
                 <Icon size={16} />
