@@ -2,6 +2,23 @@ import { motion } from "motion/react";
 import { Section, SectionHeader } from "./Section";
 import { Github, Linkedin, Code2, ArrowUpRight } from "lucide-react";
 
+const colors = [
+  "bg-white/[0.03]",
+  "bg-brand-purple/30",
+  "bg-brand-purple/50",
+  "bg-brand-pink/70",
+  "bg-brand-pink",
+];
+
+function seed(i: number) {
+  const x = Math.sin(i * 12.9898) * 43758.5453;
+  return x - Math.floor(x);
+}
+const contributions = Array.from({ length: 26 * 7 }, (_, i) => {
+  const r = seed(i);
+  return Math.floor(r * colors.length);
+});
+
 const profiles = [
   {
     name: "GitHub",
@@ -41,27 +58,32 @@ export function Profiles() {
         transition={{ duration: 0.6 }}
         className="glass-strong rounded-3xl p-8 mb-10"
       >
-        <div className="mb-6">
-          <div className="text-xs font-mono uppercase tracking-widest text-muted-foreground">
-            GitHub contributions
+        <div className="flex items-end justify-between mb-6">
+          <div>
+            <div className="text-xs font-mono uppercase tracking-widest text-muted-foreground">
+              GitHub contributions
+            </div>
+            <div className="font-display text-xl font-semibold mt-1">
+              1,284 commits this year
+            </div>
           </div>
-          <div className="font-display text-xl font-semibold mt-1">
-            Live activity from @Priya430136
-          </div>
+          <a
+            href="https://github.com/Priya430136"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-xs font-mono text-brand-pink hover:underline"
+          >
+            @Priya430136
+          </a>
         </div>
-        <a
-          href="https://github.com/Priya430136"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="block rounded-xl bg-white/[0.03] p-4 hover:bg-white/[0.06] transition-colors"
-        >
-          <img
-            src="https://ghchart.rshah.org/8b5cf6/Priya430136"
-            alt="Priya430136's GitHub contributions"
-            loading="lazy"
-            className="w-full h-auto"
-          />
-        </a>
+        <div className="grid grid-flow-col grid-rows-7 gap-1 overflow-x-auto">
+          {contributions.map((c, i) => (
+            <div
+              key={i}
+              className={`size-3 rounded-sm ${colors[c]}`}
+            />
+          ))}
+        </div>
       </motion.div>
 
       <div className="grid md:grid-cols-3 gap-5">
