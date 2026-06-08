@@ -1,6 +1,6 @@
 import { motion } from "motion/react";
 import { Section, SectionHeader } from "./Section";
-import { Award, BadgeCheck, GraduationCap, Trophy, Medal, Star } from "lucide-react";
+import { Award, BadgeCheck, GraduationCap, Trophy, Medal, Star, ExternalLink } from "lucide-react";
 
 const items = [
   { icon: BadgeCheck, title: "ServiceNow System Administrator Virtual Internship", desc: "AICTE • ServiceNow University • SmartBridge • 2026 — Completed a virtual internship covering ServiceNow administration, workflow automation, reporting, and ITSM fundamentals, with preparation for the CSA certification." },
@@ -33,6 +33,15 @@ export function Achievements() {
             </div>
             <h3 className="font-display text-lg font-semibold">{it.title}</h3>
             <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{it.desc}</p>
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-medium text-muted-foreground transition hover:bg-white/10 hover:text-foreground"
+            >
+              <ExternalLink size={12} />
+              Open credential
+            </a>
           </motion.div>
         ))}
       </div>
