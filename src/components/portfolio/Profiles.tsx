@@ -15,7 +15,7 @@ const profiles = [
     handle: "Priya430136",
     stat: "500+ solved · Top 1%",
     icon: Code2,
-    href: "https://leetcode.com/Priya430136",
+    href: "https://leetcode.com/u/sehrawatpriya430/",
   },
   {
     name: "LinkedIn",
@@ -25,14 +25,6 @@ const profiles = [
     href: "https://linkedin.com/in/priya-sehrawat-310a18289",
   },
 ];
-
-const contributions = Array.from({ length: 7 * 26 }).map((_, i) => {
-  const seed = (i * 37 + 11) % 100;
-  const level = seed < 50 ? 0 : seed < 70 ? 1 : seed < 85 ? 2 : seed < 95 ? 3 : 4;
-  return level;
-});
-
-const colors = ["rgba(255,255,255,0.04)", "rgba(99,102,241,0.25)", "rgba(99,102,241,0.5)", "rgba(139,92,246,0.7)", "rgba(236,72,153,0.9)"];
 
 export function Profiles() {
   return (
@@ -49,39 +41,27 @@ export function Profiles() {
         transition={{ duration: 0.6 }}
         className="glass-strong rounded-3xl p-8 mb-10"
       >
-        <div className="flex items-center justify-between mb-6">
-          <div>
-            <div className="text-xs font-mono uppercase tracking-widest text-muted-foreground">
-              GitHub contributions
-            </div>
-            <div className="font-display text-xl font-semibold mt-1">
-              1,284 commits in the last year
-            </div>
+        <div className="mb-6">
+          <div className="text-xs font-mono uppercase tracking-widest text-muted-foreground">
+            GitHub contributions
           </div>
-          <div className="hidden sm:flex items-center gap-2 text-xs text-muted-foreground">
-            less
-            {colors.map((c, i) => (
-              <span key={i} className="size-3 rounded-sm" style={{ background: c }} />
-            ))}
-            more
+          <div className="font-display text-xl font-semibold mt-1">
+            Live activity from @Priya430136
           </div>
         </div>
-        <div
-          className="grid gap-1"
-          style={{ gridTemplateColumns: "repeat(26, minmax(0, 1fr))" }}
+        <a
+          href="https://github.com/Priya430136"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="block rounded-xl bg-white/[0.03] p-4 hover:bg-white/[0.06] transition-colors"
         >
-          {contributions.map((lvl, i) => (
-            <motion.span
-              key={i}
-              initial={{ opacity: 0, scale: 0.5 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.3, delay: (i % 30) * 0.01 }}
-              className="aspect-square rounded-[3px]"
-              style={{ background: colors[lvl] }}
-            />
-          ))}
-        </div>
+          <img
+            src="https://ghchart.rshah.org/8b5cf6/Priya430136"
+            alt="Priya430136's GitHub contributions"
+            loading="lazy"
+            className="w-full h-auto"
+          />
+        </a>
       </motion.div>
 
       <div className="grid md:grid-cols-3 gap-5">

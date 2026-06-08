@@ -1,4 +1,4 @@
-import { Github, Linkedin, Twitter, Mail } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 
 export function Footer() {
   return (
@@ -45,7 +45,7 @@ export function Footer() {
             Elsewhere
           </div>
           <div className="flex gap-2">
-            {[Github, Linkedin, Twitter, Mail].map((Icon, i) => (
+            {[Github, Linkedin, Mail].map((Icon, i) => (
               <a
                 key={i}
                 href="#"
