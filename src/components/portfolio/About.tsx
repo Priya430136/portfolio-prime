@@ -26,7 +26,7 @@ export function About() {
           transition={{ duration: 0.7 }}
           className="lg:col-span-2"
         >
-          <div className="relative max-w-sm mx-auto">
+          <div className="relative max-w-md mx-auto">
             <div className="absolute -inset-4 bg-gradient-brand rounded-3xl blur-2xl opacity-40 animate-glow-pulse" />
             <div className="relative rounded-3xl overflow-hidden glass-strong p-2">
               <img
