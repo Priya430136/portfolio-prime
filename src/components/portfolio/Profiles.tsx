@@ -15,7 +15,7 @@ const profiles = [
     handle: "Priya430136",
     stat: "500+ solved · Top 1%",
     icon: Code2,
-    href: "https://leetcode.com/Priya430136",
+    href: "https://leetcode.com/u/sehrawatpriya430/",
   },
   {
     name: "LinkedIn",
