@@ -79,9 +79,9 @@ export function Hero() {
           className="text-5xl sm:text-7xl md:text-8xl font-bold leading-[1.05] tracking-tight"
         >
           Hi, I'm{" "}
-          <span className="text-gradient animate-gradient bg-gradient-brand bg-clip-text">
-            Alex Carter
-          </span>
+            <span className="text-gradient animate-gradient bg-gradient-brand bg-clip-text">
+              Priya
+            </span>
         </motion.h1>
 
         <motion.p
@@ -99,8 +99,8 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.5 }}
           className="mt-6 max-w-2xl mx-auto text-base sm:text-lg text-muted-foreground/80"
         >
-          I craft elegant, performant web experiences from pixel-perfect interfaces to
-          scalable backends — turning ideas into products that feel inevitable.
+          Building modern web applications with React, Node.js, and PostgreSQL while
+          continuously expanding my expertise in software development and problem solving.
         </motion.p>
 
         <motion.div

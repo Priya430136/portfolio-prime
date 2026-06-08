@@ -1,13 +1,13 @@
 import { motion } from "motion/react";
 import { Section, SectionHeader } from "./Section";
-import profile from "@/assets/profile.jpg";
+import profile from "@/assets/profile.png";
 import { Code2, Brain, Briefcase, Layers } from "lucide-react";
 
 const stats = [
-  { icon: Layers, label: "Projects Completed", value: "30+" },
-  { icon: Code2, label: "Technologies Learned", value: "25+" },
-  { icon: Brain, label: "Problems Solved", value: "500+" },
-  { icon: Briefcase, label: "Internships", value: "3" },
+  { icon: Layers, label: "Projects Completed", value: "10+" },
+  { icon: Code2, label: "Technologies Learned", value: "20+" },
+  { icon: Brain, label: "Problems Solved", value: "100+" },
+  { icon: Briefcase, label: "Internships", value: "2" },
 ];
 
 export function About() {
@@ -15,7 +15,7 @@ export function About() {
     <Section id="about">
       <SectionHeader
         eyebrow="About me"
-        title={<>The story <span className="text-gradient">behind the code</span></>}
+        title={<>Driven by Technology, <span className="text-gradient">Focused on Impact</span></>}
       />
 
       <div className="grid lg:grid-cols-5 gap-10 items-center">
@@ -52,14 +52,16 @@ export function About() {
           className="lg:col-span-3 space-y-6"
         >
           <p className="text-lg text-muted-foreground leading-relaxed">
-            I'm a passionate full-stack developer who loves transforming complex problems
-            into clean, intuitive digital experiences. My journey began with a fascination
-            for how things work — and evolved into building things that work beautifully.
+            I'm a Computer Science Engineering student at VIT Bhopal with a strong interest in
+            full-stack development, software engineering, and building impactful digital
+            solutions. I enjoy creating modern web applications, exploring new technologies,
+            and turning ideas into practical products through clean and efficient code.
           </p>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            With a Computer Science background and a relentless curiosity, I specialize in
-            modern web technologies, scalable architectures, and human-centered interfaces.
-            I'm currently focused on AI-driven products and developer experience tooling.
+            Through academic projects and internship experience, I have gained exposure to web
+            development, databases, and infrastructure concepts. I'm continuously improving my
+            skills in modern technologies while focusing on building scalable applications,
+            solving real-world problems, and growing as a software engineer.
           </p>
 
           <div className="glass rounded-2xl p-5">
@@ -70,7 +72,7 @@ export function About() {
               B.Tech, Computer Science Engineering
             </div>
             <div className="text-sm text-muted-foreground">
-              University of Technology · 2022 – 2026 · CGPA 8.9 / 10
+              VIT Bhopal University · 2023 – 2027 · CGPA 8.58 / 10
             </div>
           </div>
         </motion.div>

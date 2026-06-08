@@ -15,7 +15,7 @@ const items = [
     icon: Users,
     period: "2024 · Present",
     title: "Lead, Developer Student Club",
-    org: "University of Technology",
+    org: "VIT Bhopal University",
     description:
       "Organize hackathons, workshops, and technical talks for 400+ student developers across campus.",
   },
@@ -37,9 +37,9 @@ const items = [
   },
   {
     icon: GraduationCap,
-    period: "2022 – 2026",
+    period: "2023 – 2027",
     title: "B.Tech, Computer Science",
-    org: "University of Technology",
+    org: "VIT Bhopal University",
     description: "Coursework: Algorithms, Distributed Systems, Machine Learning, HCI.",
   },
 ];
