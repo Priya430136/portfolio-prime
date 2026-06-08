@@ -3,12 +3,11 @@ import { Section, SectionHeader } from "./Section";
 import { Award, BadgeCheck, GraduationCap, Trophy, Medal, Star } from "lucide-react";
 
 const items = [
-  { icon: BadgeCheck, title: "Certification Title", desc: "Issuing organization · Year — short description of the credential." },
-  { icon: Award, title: "Certification Title", desc: "Issuing organization · Year — short description of the credential." },
-  { icon: GraduationCap, title: "Course / Specialization", desc: "Platform · Year — key skills covered in this program." },
-  { icon: Trophy, title: "Achievement Title", desc: "Recognition or competition result with a brief context line." },
-  { icon: Medal, title: "Achievement Title", desc: "Recognition or competition result with a brief context line." },
-  { icon: Star, title: "Achievement Title", desc: "Recognition or competition result with a brief context line." },
+  { icon: BadgeCheck, title: "ServiceNow System Administrator Virtual Internship", desc: "AICTE • ServiceNow University • SmartBridge • 2026 — Completed a virtual internship covering ServiceNow administration, workflow automation, reporting, and ITSM fundamentals, with preparation for the CSA certification." },
+  { icon: Award, title: "IBM Data Analyst Professional Certificate", desc: "IBM • Coursera • 2026 — Completed IBM's professional certification covering Excel, SQL, Python, data visualization, databases, and analytics for real-world business problems." },
+  { icon: GraduationCap, title: "The Bits and Bytes of Computer Networking", desc: "Google • Coursera • 2025— Learned networking fundamentals including TCP/IP, DNS, routing, network protocols, troubleshooting, and internet architecture." },
+  { icon: Trophy, title: "Introduction to Machine Learning", desc: "NPTEL • 2025 - Completed foundational training in machine learning, covering supervised learning, classification, regression, model evaluation, and predictive analytics." },
+  { icon: Medal, title: "Marketing Analytics", desc: "NPTEL • 2026 - Learned data-driven marketing techniques, customer analytics, market segmentation, forecasting, and business decision-making using analytical methods." },
 ];
 
 export function Achievements() {
