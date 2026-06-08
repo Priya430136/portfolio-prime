@@ -8,21 +8,21 @@ const profiles = [
     handle: "@Priya430136",
     stat: "1.2k+ stars · 280 repos",
     icon: Github,
-    href: "#",
+    href: "https://github.com/Priya430136",
   },
   {
     name: "LeetCode",
     handle: "Priya430136",
     stat: "500+ solved · Top 1%",
     icon: Code2,
-    href: "#",
+    href: "https://leetcode.com/Priya430136",
   },
   {
     name: "LinkedIn",
     handle: "in/priya-sehrawat-310a18289",
     stat: "5k+ connections",
     icon: Linkedin,
-    href: "#",
+    href: "https://linkedin.com/in/priya-sehrawat-310a18289",
   },
 ];
 
