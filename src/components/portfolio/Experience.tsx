@@ -1,6 +1,9 @@
 import { motion } from "motion/react";
 import { Section, SectionHeader } from "./Section";
 import { Briefcase, GraduationCap, Award, Users, ExternalLink } from "lucide-react";
+import internshipLetter from "@/assets/internship_letter.asset.json";
+import uxClub from "@/assets/ux_club.asset.json";
+import matrixClub from "@/assets/matrix_club.asset.json";
 
 const items = [
   {
@@ -10,6 +13,7 @@ const items = [
     org: "Maruti Suzuki India Limited",
     description:
       "Studied data center infrastructure management concepts and built an infrastructure control prototype supporting visibility, monitoring, and asset tracking.",
+    href: "#",
   },
   {
     icon: Briefcase,
@@ -18,6 +22,7 @@ const items = [
     org: "Maruti Suzuki India Limited",
     description:
       "Developed an internal web application using ASP.NET Web Forms and Oracle PL/SQL, automating data management and improving workflow efficiency.",
+    href: internshipLetter.url,
   },
   {
     icon: Users,
@@ -26,6 +31,7 @@ const items = [
     org: "VIT Bhopal University",
     description:
       "Designed digital content and promotional materials for club events while contributing to the creative and branding initiatives of the multimedia club.",
+    href: matrixClub.url,
   },
   {
     icon: Users,
@@ -34,6 +40,7 @@ const items = [
     org: "VIT Bhopal University",
     description:
       "Collaborated with the event management team to organize club activities, support student engagement initiatives, and contribute to the growth of the UX community on campus.",
+    href: uxClub.url,
   },
   {
     icon: GraduationCap,
@@ -41,6 +48,7 @@ const items = [
     title: "B.Tech, Computer Science",
     org: "VIT Bhopal University",
     description: "Coursework: Data Structures & Algorithms, Database Management Systems, Operating Systems, Computer Networks, Software Engineering.",
+    href: "#",
   },
 ];
 
@@ -86,7 +94,7 @@ export function Experience() {
                       {it.description}
                     </p>
                     <a
-                      href="#"
+                      href={it.href}
                       target="_blank"
                       rel="noopener noreferrer"
                       className={`mt-4 inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-medium text-muted-foreground transition hover:bg-white/10 hover:text-foreground ${left ? "md:ml-auto" : ""}`}
