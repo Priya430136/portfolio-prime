@@ -15,10 +15,10 @@ import { BackToTop, Cursor, ScrollProgress } from "@/components/portfolio/Chrome
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Alex Carter · Full-Stack Developer" },
-      { name: "description", content: "Portfolio of Alex Carter — full-stack developer crafting elegant, performant web experiences with React, TypeScript, and Node.js." },
-      { property: "og:title", content: "Alex Carter · Full-Stack Developer" },
-      { property: "og:description", content: "Portfolio of Alex Carter — full-stack developer crafting elegant, performant web experiences." },
+      { title: "Priya · Full-Stack Developer" },
+      { name: "description", content: "Portfolio of Priya — full-stack developer building modern web applications with React, Node.js, and PostgreSQL." },
+      { property: "og:title", content: "Priya · Full-Stack Developer" },
+      { property: "og:description", content: "Portfolio of Priya — full-stack developer building modern web applications." },
     ],
   }),
   component: Index,

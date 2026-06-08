@@ -7,10 +7,10 @@ export function Footer() {
         <div>
           <div className="flex items-center gap-2">
             <span className="size-8 rounded-lg bg-gradient-brand grid place-items-center font-display font-bold text-white shadow-glow">
-              D
+              P
             </span>
             <span className="font-display font-semibold tracking-tight">
-              dev<span className="text-gradient">.folio</span>
+              Priya<span className="text-gradient">.dev</span>
             </span>
           </div>
           <p className="mt-4 text-sm text-muted-foreground max-w-xs">
@@ -59,7 +59,7 @@ export function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-7xl px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted-foreground">
-          <div>© {new Date().getFullYear()} Alex Carter. Crafted with care.</div>
+          <div>© {new Date().getFullYear()} Priya. Crafted with care.</div>
           <div className="font-mono">Designed & built in dark mode.</div>
         </div>
       </div>

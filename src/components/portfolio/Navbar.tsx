@@ -34,10 +34,10 @@ export function Navbar() {
         <div className="flex items-center justify-between h-14">
           <a href="#home" className="flex items-center gap-2 group">
             <span className="size-8 rounded-lg bg-gradient-brand grid place-items-center font-display font-bold text-white shadow-glow">
-              D
+              P
             </span>
             <span className="font-display font-semibold tracking-tight">
-              dev<span className="text-gradient">.folio</span>
+              Priya<span className="text-gradient">.dev</span>
             </span>
           </a>
 
