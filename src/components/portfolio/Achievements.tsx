@@ -1,6 +1,6 @@
 import { motion } from "motion/react";
 import { Section, SectionHeader } from "./Section";
-import { Award, BadgeCheck, GraduationCap, Trophy, Medal, Star } from "lucide-react";
+import { Award, BadgeCheck, GraduationCap, Trophy, Medal, Star, ExternalLink } from "lucide-react";
 
 const items = [
   { icon: BadgeCheck, title: "ServiceNow System Administrator Virtual Internship", desc: "AICTE • ServiceNow University • SmartBridge • 2026 — Completed a virtual internship covering ServiceNow administration, workflow automation, reporting, and ITSM fundamentals, with preparation for the CSA certification." },

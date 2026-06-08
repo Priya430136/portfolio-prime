@@ -1,6 +1,6 @@
 import { motion } from "motion/react";
 import { Section, SectionHeader } from "./Section";
-import { Briefcase, GraduationCap, Award, Users } from "lucide-react";
+import { Briefcase, GraduationCap, Award, Users, ExternalLink } from "lucide-react";
 
 const items = [
   {
