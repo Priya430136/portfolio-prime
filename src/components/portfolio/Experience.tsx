@@ -13,7 +13,7 @@ const items = [
   },
   {
     icon: Briefcase,
-    period: "2024-2025",
+    period: "2025 · Summer",
     title: "Web Development Intern",
     org: "Maruti Suzuki India Limited",
     description:

@@ -1,22 +1,22 @@
 import { motion } from "motion/react";
 import { Section, SectionHeader } from "./Section";
-import { Trophy, Medal, Star, Zap, BookOpen, Flag } from "lucide-react";
+import { Award, BadgeCheck, GraduationCap, Trophy, Medal, Star } from "lucide-react";
 
 const items = [
-  { icon: Trophy, title: "Winner · CodeStorm Hackathon", desc: "First place out of 200+ teams building an AI campus assistant." },
-  { icon: Medal, title: "Top 1% on LeetCode", desc: "500+ problems solved with a 2100+ contest rating." },
-  { icon: Star, title: "Google Cloud Certified", desc: "Associate Cloud Engineer certification." },
-  { icon: Zap, title: "Smart India Hackathon Finalist", desc: "National finalist in software product track." },
-  { icon: BookOpen, title: "Published Research", desc: "Co-authored paper on lightweight transformers (IEEE)." },
-  { icon: Flag, title: "Open Source Maintainer", desc: "Maintaining a UI library with 1.2k+ GitHub stars." },
+  { icon: BadgeCheck, title: "Certification Title", desc: "Issuing organization · Year — short description of the credential." },
+  { icon: Award, title: "Certification Title", desc: "Issuing organization · Year — short description of the credential." },
+  { icon: GraduationCap, title: "Course / Specialization", desc: "Platform · Year — key skills covered in this program." },
+  { icon: Trophy, title: "Achievement Title", desc: "Recognition or competition result with a brief context line." },
+  { icon: Medal, title: "Achievement Title", desc: "Recognition or competition result with a brief context line." },
+  { icon: Star, title: "Achievement Title", desc: "Recognition or competition result with a brief context line." },
 ];
 
 export function Achievements() {
   return (
     <Section id="achievements">
       <SectionHeader
-        eyebrow="Highlights"
-        title={<>Wins worth <span className="text-gradient">celebrating</span></>}
+        eyebrow="Credentials"
+        title={<>Certifications & <span className="text-gradient">Achievements</span></>}
       />
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         {items.map((it, i) => (
