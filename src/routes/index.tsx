@@ -7,7 +7,7 @@ import { Projects } from "@/components/portfolio/Projects";
 import { Experience } from "@/components/portfolio/Experience";
 import { Achievements } from "@/components/portfolio/Achievements";
 import { Profiles } from "@/components/portfolio/Profiles";
-import { Testimonials } from "@/components/portfolio/Testimonials";
+
 import { Contact } from "@/components/portfolio/Contact";
 import { Footer } from "@/components/portfolio/Footer";
 import { BackToTop, Cursor, ScrollProgress } from "@/components/portfolio/Chrome";
