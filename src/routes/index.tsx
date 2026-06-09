@@ -38,7 +38,7 @@ function Index() {
         <Experience />
         <Achievements />
         <Profiles />
-        <Testimonials />
+        
         <Contact />
       </main>
       <Footer />
