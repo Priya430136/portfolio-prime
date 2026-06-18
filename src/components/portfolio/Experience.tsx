@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import { Section, SectionHeader } from "./Section";
 import { Briefcase, GraduationCap, Award, Users, ExternalLink } from "lucide-react";
 import internshipLetter from "@/assets/internship_letter.asset.json";
+import internship2 from "@/assets/internship_2.jpg.asset.json";
 import uxClub from "@/assets/ux_club.asset.json";
 import matrixClub from "@/assets/matrix_club.asset.json";
 
@@ -13,7 +14,7 @@ const items = [
     org: "Maruti Suzuki India Limited",
     description:
       "Studied data center infrastructure management concepts and built an infrastructure control prototype supporting visibility, monitoring, and asset tracking.",
-    href: "#",
+    href: internship2.url,
   },
   {
     icon: Briefcase,
